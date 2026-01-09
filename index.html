@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#0b0d12" />
+  <title>Starsiky — реклама и задания в Telegram (для рекламодателей)</title>
+  <meta name="description" content="Премиальная витрина Starsiky для рекламодателей: задания, обязательные подписки, прайсы, условия и быстрый запуск." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="stars"></canvas>
+
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="brand" href="#top" aria-label="Starsiky">
+        <span class="brand__mark">★</span>
+        <span class="brand__name">Starsiky</span>
+        <span class="brand__tag" data-i18n="tagline">для рекламодателей</span>
+      </a>
+
+      <nav class="nav">
+        <a href="#formats" data-i18n="nav_formats">Форматы</a>
+        <a href="#pricing" data-i18n="nav_pricing">Прайс</a>
+        <a href="#proof" data-i18n="nav_proof">Доверие</a>
+      </nav>
+
+      <div class="topbar__right">
+        <div class="lang" role="group" aria-label="Language">
+          <button class="lang__btn is-active" type="button" data-lang="ru">RU</button>
+          <button class="lang__btn" type="button" data-lang="en">EN</button>
+        </div>
+        <a class="btn btn--ghost" href="#contact" data-i18n="nav_contact">Запустить размещение</a>
+        <a class="btn btn--primary btn--small" id="botTopLink" href="https://t.me/starsiky_bot" target="_blank" rel="noreferrer" data-i18n="nav_bot">Открыть бот</a>
+        <button class="burger" id="burger" aria-label="Меню" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile" id="mobile">
+      <div class="mobile__row">
+        <a href="#formats" data-i18n="nav_formats">Форматы</a>
+        <a href="#pricing" data-i18n="nav_pricing">Прайс</a>
+        <a href="#proof" data-i18n="nav_proof">Доверие</a>
+      </div>
+      <div class="mobile__row mobile__row--split">
+        <div class="lang" role="group" aria-label="Language">
+          <button class="lang__btn is-active" type="button" data-lang="ru">RU</button>
+          <button class="lang__btn" type="button" data-lang="en">EN</button>
+        </div>
+        <a class="btn btn--primary" href="#contact" data-i18n="nav_mobile_contact">Запустить размещение</a>
+        <a class="btn btn--ghost" id="botMobileLink" href="https://t.me/starsiky_bot" target="_blank" rel="noreferrer" data-i18n="nav_mobile_bot">Открыть бот</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <div class="pill reveal">
+            <span class="dot"></span> <span data-i18n="pill">активный Telegram‑трафик из TikTok</span>
+          </div>
+          <h1 class="reveal" data-i18n-html="hero_h1">
+            Реклама и задания в <span class="grad">Starsiky</span><br/>
+            когда нужна <span class="grad2">реальная активность</span>, а не «пустые подписки»
+          </h1>
+
+          <p class="lead reveal" data-i18n-html="hero_lead">
+            Мы приводим людей в ваш канал и даём гарантированный объём действий — подписки и выполнения — через
+            игровую механику Starsiky. Рост аудитории стабильно <b>+750 пользователей в сутки</b> за счёт TikTok‑воронки.
+          </p>
+
+          <div class="hero__cta reveal">
+            <a class="btn btn--primary" href="#pricing" data-i18n="cta_pricing">Посмотреть прайс</a>
+            <a class="btn btn--secondary" href="#contact" data-i18n="cta_contact">Связаться и запустить</a>
+            <a class="btn btn--ghost" id="botHeroLink" href="https://t.me/starsiky_bot" target="_blank" rel="noreferrer" data-i18n="cta_bot">Открыть бот</a>
+          </div>
+
+          <div class="hero__badges reveal">
+            <div class="badge">
+              <div class="badge__kpi"><span data-count="750">0</span>+</div>
+              <div class="badge__txt" data-i18n="badge1_txt">новых пользователей / сутки</div>
+            </div>
+            <div class="badge">
+              <div class="badge__kpi"><span data-count="500">0</span>+</div>
+              <div class="badge__txt" data-i18n="badge2_txt">минимальный объём</div>
+            </div>
+            <div class="badge">
+              <div class="badge__kpi" data-i18n="badge3_kpi">24–48 ч</div>
+              <div class="badge__txt" data-i18n="badge3_txt">срок выполнения</div>
+            </div>
+          </div>
+
+          <div class="note reveal">
+            <div class="note__icon">✔</div>
+            <div class="note__text" data-i18n-html="note">
+              Работаем <b>только по предоплате</b>. Объёмы — от <b>500</b> подписок/выполнений.
+              Чем больше объём — тем выгоднее цена. <b>Всегда можем договориться.</b>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="glass">
+            <div class="glass__top">
+              <div class="chip">Business</div>
+              <div class="chip chip--muted">Telegram</div>
+              <div class="chip chip--muted">TikTok</div>
+            </div>
+
+            <div class="dash">
+              <div class="dash__row">
+                <div class="dash__label" data-i18n="dash_src">Источник трафика</div>
+                <div class="dash__value">
+                  <span class="icon icon--tiktok" aria-hidden="true"></span> TikTok
+                </div>
+              </div>
+              <div class="dash__row">
+                <div class="dash__label" data-i18n="dash_mech">Механика</div>
+                <div class="dash__value" data-i18n="dash_mech_val">Игровые задания + мотивация ⭐</div>
+              </div>
+              <div class="dash__row">
+                <div class="dash__label" data-i18n="dash_quality">Контроль качества</div>
+                <div class="dash__value" data-i18n="dash_quality_val">Аудит подписок + антифрод</div>
+              </div>
+
+              <div class="dash__divider"></div>
+
+              <div class="dash__row">
+                <div class="dash__label" data-i18n="dash_term">Скорость залива</div>
+                <div class="dash__value" data-i18n="dash_term_val">в среднем 24–48 часов</div>
+              </div>
+              <div class="dash__row">
+                <div class="dash__label" data-i18n="dash_volume">Минимальный объём</div>
+                <div class="dash__value" data-i18n="dash_volume_val">от 500 действий</div>
+              </div>
+</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="logos">
+      <div class="container">
+        <div class="logos__grid reveal">
+          <div class="logos__item" data-i18n="logos1">Telegram</div>
+          <div class="logos__item" data-i18n="logos2">TikTok</div>
+          <div class="logos__item" data-i18n="logos3">Performance</div>
+          <div class="logos__item" data-i18n="logos4">Прозрачный отчёт</div>
+          <div class="logos__item" data-i18n="logos5">Anti‑Fraud</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="formats" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="reveal" data-i18n="formats_h2">Форматы продвижения</h2>
+          <p class="muted reveal" data-i18n="formats_p">
+            Выбирайте то, что нужно: подписки в канал, или действия. Мы подстроим механику под вашу задачу.
+          </p>
+        </div>
+
+        <div class="cards">
+          <article class="card reveal">
+            <div class="card__icon">📌</div>
+            <h3 data-i18n="card_op">Обязательная подписка (ОП)</h3>
+            <p data-i18n="card_op_p">
+              Пользователь подписывается на ваш канал, иначе не получает доступ к механикам. Есть проверки и аудит.
+            </p>
+            <ul>
+              <li data-i18n="card_op_li1">Качественные подписки</li>
+              <li data-i18n="card_op_li2">Контроль отписок</li>
+              <li data-i18n="card_op_li3">Отчёт по объёму</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">✅</div>
+            <h3 data-i18n="card_tasks">Задания</h3>
+            <p data-i18n="card_tasks_p">
+              Выполнение целевого действия: подписка, реакция, комментарий или любое простое действие по ТЗ.
+            </p>
+            <ul>
+              <li data-i18n="card_tasks_li1">Гибкое ТЗ</li>
+              <li data-i18n="card_tasks_li2">Плавная выдача объёма</li>
+              <li data-i18n="card_tasks_li3">Фиксация выполнений</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section section--alt">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="reveal" data-i18n="pricing_h2">Прайс и условия</h2>
+          <p class="muted reveal" data-i18n="pricing_p">Чётко, просто, без «скрытых условий». Минимальный объём — от 500.</p>
+        </div>
+
+        <div class="pricing">
+          <div class="pricecard reveal">
+            <div class="pricecard__top">
+              <div class="pricecard__name" data-i18n="price_tasks">Задания</div>
+              <div class="pricecard__price">1.5 ₽ <span data-i18n="per_action">/ выполнение</span></div>
+            </div>
+            <div class="pricecard__body">
+              <ul class="check">
+                <li data-i18n="price_tasks_li1">Любое простое действие по ТЗ</li>
+                <li data-i18n="price_tasks_li2">Контроль качества выполнения</li>
+                <li data-i18n="price_tasks_li3">Отчёт по объёму</li>
+              </ul>
+              <div class="pricecard__meta">
+                <div data-i18n-html="price_tasks_meta1"><b>Минимум:</b> 500 выполнений</div>
+                <div data-i18n-html="price_tasks_meta2"><b>Оплата:</b> предоплата</div>
+              </div>
+              <a class="btn btn--primary btn--full" href="#contact" data-i18n="price_tasks_btn">Заказать задания</a>
+            </div>
+          </div>
+
+          <div class="pricecard pricecard--featured reveal">
+            <div class="ribbon" data-i18n="top_ribbon">ТОП</div>
+            <div class="pricecard__top">
+              <div class="pricecard__name" data-i18n="price_op">Обязательная подписка</div>
+              <div class="pricecard__price">2 ₽ <span data-i18n="per_sub">/ подписка</span></div>
+            </div>
+            <div class="pricecard__body">
+              <ul class="check">
+                <li data-i18n="price_op_li1">Гейтинг доступом в механике</li>
+                <li data-i18n="price_op_li2">Периодический аудит подписки</li>
+                <li data-i18n="price_op_li3">Снижение «мёртвых» подписок</li>
+              </ul>
+              <div class="pricecard__meta">
+                <div data-i18n-html="price_op_meta1"><b>Минимум:</b> 500 подписок</div>
+                <div data-i18n-html="price_op_meta2"><b>Оплата:</b> предоплата</div>
+              </div>
+              <a class="btn btn--secondary btn--full" href="#contact" data-i18n="price_op_btn">Заказать ОП</a>
+            </div>
+          </div>
+
+          <div class="pricecard reveal">
+            <div class="pricecard__top">
+              <div class="pricecard__name" data-i18n="price_mix">Пакет “Микс”</div>
+              <div class="pricecard__price" data-i18n="price_mix_price">индивидуально</div>
+            </div>
+            <div class="pricecard__body">
+              <ul class="check">
+                <li data-i18n="price_mix_li1">ОП + задания под вашу цель</li>
+                <li data-i18n="price_mix_li2">Плавная выдача объёма</li>
+                <li data-i18n="price_mix_li3">Сценарий под вашу нишу</li>
+              </ul>
+              <div class="pricecard__meta">
+                <div data-i18n-html="price_mix_meta1"><b>Минимум:</b> от 500</div>
+                <div data-i18n-html="price_mix_meta2"><b>Оплата:</b> предоплата</div>
+              </div>
+              <a class="btn btn--ghost btn--full" href="#contact" data-i18n="price_mix_btn">Обсудить микс</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="dealnote reveal" role="note">
+          <div class="dealnote__icon">💼</div>
+          <div class="dealnote__text" data-i18n-html="deal_note">
+            <b>Объём = выгода.</b> Чем больше объём, тем лучше цена. Всегда можем договориться под вашу задачу.
+          </div>
+        </div>
+
+        <div class="callout reveal">
+          <div class="callout__left">
+            <h3 data-i18n="launch_h3">Как проходит запуск</h3>
+            <p class="muted" data-i18n="launch_p">
+              1) ТЗ → 2) согласование → 3) предоплата → 4) запуск → 5) выдача объёма → 6) отчёт.
+            </p>
+          </div>
+          <div class="callout__right">
+            <a class="btn btn--primary" href="#contact" data-i18n="launch_btn">Запустить сейчас</a>
+            <a class="btn btn--ghost" href="#proof" data-i18n="proof_btn">Посмотреть доверие</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="proof" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="reveal" data-i18n="proof_h2">Почему нам доверяют</h2>
+          <p class="muted reveal" data-i18n="proof_p">
+            Мы строим performance‑подход в Telegram: прозрачные правила, аудит и антифрод. Вам важны действия.
+          </p>
+        </div>
+
+        <div class="proof">
+          <div class="proof__item reveal">
+            <div class="proof__icon">🛡️</div>
+            <div class="proof__title" data-i18n="proof1t">Anti‑Fraud & модерация</div>
+            <div class="proof__text" data-i18n="proof1p">Аномалии по рефам/активности отлавливаются и разбираются админом.</div>
+          </div>
+          <div class="proof__item reveal">
+            <div class="proof__icon">📊</div>
+            <div class="proof__title" data-i18n="proof2t">Отчётность</div>
+            <div class="proof__text" data-i18n="proof2p">Фиксация выполнений/подписок + понятная статистика по кампании.</div>
+          </div>
+          <div class="proof__item reveal">
+            <div class="proof__icon">🚀</div>
+            <div class="proof__title" data-i18n="proof3t">Трафик из TikTok</div>
+            <div class="proof__text" data-i18n-html="proof3p">Стабильный приток аудитории. Средний ежедневный прирост — <b>+750</b> пользователей.</div>
+          </div>
+          <div class="proof__item reveal">
+            <div class="proof__icon">⚙️</div>
+            <div class="proof__title" data-i18n="proof4t">Гибкая механика</div>
+            <div class="proof__text" data-i18n="proof4p">ОП, задания, миксы. Настраиваем под вашу нишу и требования.</div>
+          </div>
+        </div>
+
+        <div class="metrics reveal">
+          <div class="metrics__left">
+            <h3 data-i18n="metrics_h3">Коротко о главном</h3>
+            <p class="muted" data-i18n="metrics_p">
+              Минимум цифр — максимум смысла: рост, сроки, объёмы и прозрачные условия.
+            </p>
+            <div class="metrics__grid">
+              <div class="metric">
+                <div class="metric__v" data-i18n="m1v">+750/сутки</div>
+                <div class="metric__t" data-i18n="m1t">приток новой аудитории</div>
+              </div>
+              <div class="metric">
+                <div class="metric__v" data-i18n="m2v">24–48 ч</div>
+                <div class="metric__t" data-i18n="m2t">срок выполнения (в среднем)</div>
+              </div>
+              <div class="metric">
+                <div class="metric__v" data-i18n="m3v">от 500</div>
+                <div class="metric__t" data-i18n="m3t">минимальный объём</div>
+              </div>
+              <div class="metric">
+                <div class="metric__v" data-i18n="m4v">предоплата</div>
+                <div class="metric__t" data-i18n="m4t">работаем только так</div>
+              </div>
+            </div>
+          </div>
+          <div class="metrics__right">
+            <div class="proofcard reveal">
+              <div class="proofcard__head">
+                <div class="proofcard__title" data-i18n="proofcard_title">Доказательства по запросу</div>
+                <div class="proofcard__chip" data-i18n="proofcard_chip">скрины / отчёты</div>
+              </div>
+              <div class="proofcard__body" data-i18n="proofcard_p">
+                Покажем статистику из админки, примеры выдачи объёма и отчёты по размещениям — в переписке.
+              </div>
+              <div class="proofcard__foot">
+                <span class="dot"></span><span data-i18n="proofcard_f1">Прозрачные условия</span>
+                <span class="dot"></span><span data-i18n="proofcard_f2">Контроль качества</span>
+                <span class="dot"></span><span data-i18n="proofcard_f3">Anti‑Fraud</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container">
+        <div class="contact__grid">
+          <div class="contact__left reveal">
+            <h2 data-i18n="contact_h2">Выдача объёма в среднем за 24–48 часов</h2>
+            <p class="muted" data-i18n="contact_p">
+              Напиши нам — быстро согласуем формат и объём. Работаем по предоплате, выдаём оговорённый объём и даём отчёт.
+            </p>
+
+            <div class="contact__cards">
+              <div class="contact__card">
+                <div class="contact__k" data-i18n="contact_k1">Минимум</div>
+                <div class="contact__v" data-i18n="contact_v1">от 500</div>
+              </div>
+              <div class="contact__card">
+                <div class="contact__k" data-i18n="contact_k2">Срок выполнения</div>
+                <div class="contact__v" data-i18n="contact_v2">24–48 ч</div>
+              </div>
+              <div class="contact__card">
+                <div class="contact__k" data-i18n="contact_k3">Форматы</div>
+                <div class="contact__v" data-i18n="contact_v3">ОП / Задания</div>
+              </div>
+            </div>
+
+            <div class="contact__buttons">
+              <a class="btn btn--primary" id="tgLink" href="https://t.me/" target="_blank" rel="noreferrer" data-i18n="tg_btn">Написать в Telegram</a>
+              <a class="btn btn--secondary" id="botContactLink" href="https://t.me/starsiky_bot" target="_blank" rel="noreferrer" data-i18n="bot_btn">Открыть бота</a>
+              <button class="btn btn--ghost" id="copyBtn" data-i18n="copy_btn">Скопировать текст заявки</button>
+            </div>
+
+            <div class="toast" id="toast" role="status" aria-live="polite">Скопировано</div>
+          </div>
+
+          <div class="contact__right reveal">
+            <div class="formglass">
+              <div class="formglass__head">
+                <div class="formglass__title" data-i18n="form_title">Заявка (шаблон)</div>
+                <div class="formglass__chip" data-i18n="form_chip">для копирования</div>
+              </div>
+              <textarea id="leadText" spellcheck="false"></textarea>
+              <div class="formglass__foot">
+                <span data-i18n="form_foot1">Совет: прикрепи ссылку на канал и краткое ТЗ.</span>
+                <span class="sep"></span>
+                <span data-i18n="form_foot2">Ответ обычно быстро.</span>
+              </div>
+            </div>
+
+            <div class="download reveal">
+              <div class="download__icon">✨</div>
+              <div class="download__txt" data-i18n-html="dl_txt">
+                <b>Бонус:</b> в архиве лежит “animations pack” (SVG‑анимации). Их можно использовать в других страницах.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="footer">
+          <div>© <span id="year"></span> Starsiky</div>
+          <div class="footer__links">
+            <a href="#top" data-i18n="footer_top">Наверх</a>
+            <span class="sep"></span>
+            <a href="#pricing" data-i18n="footer_price">Прайс</a>
+            <span class="sep"></span>
+            <a href="#contact" data-i18n="footer_contact">Контакты</a>
+          </div>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
